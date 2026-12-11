@@ -19,8 +19,8 @@ give the build command and the test run.
   C++ suite, `Automation RunTests RealisticSensors+Tempo.ROS+SceneManifest`, runs them.
 - The public headers (`Source/SceneManifest/Public`) are in the testbed's C++ docs check
   (`tools/lanes/check_cpp_docs.py`).
-- The images under `ExternalAssets/images/` and the icon in `Resources/` are Git LFS files (`.gitattributes`):
-  `git lfs pull` after a clone.
+- The images under `ExternalAssets/images/` and the icon in `Resources/` are plain git files, marked `binary` in
+  `.gitattributes`; this repository uses no Git LFS.
 
 ## Conventions
 

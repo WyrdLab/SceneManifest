@@ -12,10 +12,7 @@ purpose: anything can change from one commit to the next, names, layouts and fil
 ## Clone
 
 ```bash
-git lfs install                  # once per machine: this repo keeps its binary files in Git LFS
-git clone <repo URL> SceneManifest
-cd SceneManifest
-git lfs pull
+git clone https://github.com/WyrdLab/SceneManifest.git
 ```
 
 ## When to Use
