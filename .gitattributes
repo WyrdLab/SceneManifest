@@ -1,0 +1,6 @@
+# Binary files: never converted or diffed as text.
+*.png binary
+*.uasset binary
+*.umap binary
+*.gif binary
+*.mp4 binary
